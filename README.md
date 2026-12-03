@@ -15,6 +15,15 @@
 ![Spring](https://img.shields.io/badge/spring-6DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
 ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
 
+<h2>Aviso de HIATO</h2>
+
+Agora que o projeto foi devidamente apresentando e avaliado, ele entrará num período de hiato, sem uma previsão de retorno.
+Mas, ele voltará em algum momento, com novas funcionalidades, melhor UX, e correções de bugs, somente depois de eu descansar
+devidamente, voltar a programar e conseguir pensar nesse projeto novamente.
+
+— Heber
+
+
 <b>PROPOSTA:</b> Ferramenta para criação de diagramas UML, com funcionalidades extras para o ambiente educacional.
 
 Projeto baseado no [brModelo](https://github.com/chcandido/brModelo), visando criar uma ferramenta mais moderna, com correção de algumas falhas,
